@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 607f76ae5e500b041a0eb5ef40c95fb8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - weaponPrefab: {instanceID: 0}
+  - shootSound: {fileID: 8300000, guid: 405f560dd1f65f94194cf9315f8c93bd, type: 3}
+  - reloadSound: {fileID: 8300000, guid: 586bcbbc9d74554428846cbf4425691b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
